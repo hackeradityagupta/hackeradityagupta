@@ -14,7 +14,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-b47b1431b/)
-[![Gmail](https://img.shields.io/badge/Email-adityaofficial772%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaofficial772@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-adityaggupta0976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaggupta0976@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-hackeradityagupta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackeradityagupta)
 [![X](https://img.shields.io/badge/X-@AdityaG51227057-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdityaG51227057)
 
@@ -29,7 +29,7 @@ name:      Aditya Gupta
 role:      B.Tech CSE (Cyber Security) Student
 location:  Surat, Gujarat, India
 focus:     Ethical Hacking · Network Security
-email:     adityaofficial772@gmail.com
+email:     adityaggupta0976@gmail.com
 ```
 
 - 🎓 Pursuing **B.Tech in Computer Science (Cyber Security)** at **Parul Institute of Technology, Vadodara** — GPA **7.10**
@@ -112,7 +112,7 @@ email:     adityaofficial772@gmail.com
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-b47b1431b/)
-[![Email](https://img.shields.io/badge/Say%20Hello-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adityaofficial772@gmail.com)
+[![Email](https://img.shields.io/badge/Say%20Hello-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adityaggupta0976@gmail.com)
 
 <br/>
 
