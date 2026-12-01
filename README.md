@@ -93,9 +93,6 @@ email:     adityaofficial772@gmail.com
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hackeradityagupta&theme=github_dark" alt="Repos per language" />
 
-<br/>
-
-<img height="165" src="https://streak-stats.demolab.com?user=hackeradityagupta&theme=github-dark&hide_border=true" alt="GitHub streak" />
 
 </div>
 
