@@ -17,6 +17,7 @@
 [![Gmail](https://img.shields.io/badge/Email-adityaggupta0976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaggupta0976@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-hackeradityagupta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hackeradityagupta)
 [![X](https://img.shields.io/badge/X-@AdityaG51227057-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdityaG51227057)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-AadityaGupta-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AadityaGupta)
 
 </div>
 
@@ -37,6 +38,7 @@ email:     adityaggupta0976@gmail.com
 - 💼 **Cyber Security Industrial Intern** @ SkillRized *(Wipro Credential Platform Partner)* — Jun 2025 – Sep 2025
 - 🧪 Building security tools: **Intrusion Detection System, Firewall, File Encryption, Password Strength Checker**
 - 🌱 Currently sharpening **penetration testing, malware analysis and incident monitoring**
+- 🎯 **TryHackMe Top 1%** — 272 rooms completed, 37 badges, Jr Penetration Tester path
 - 📍 Based in **Surat, India** · Open to internships & entry-level security roles
 
 ---
@@ -83,6 +85,29 @@ email:     adityaggupta0976@gmail.com
 
 ---
 
+## 🎯 TryHackMe — Hands-On Security Training
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/AadityaGupta">
+  <img src="https://img.shields.io/badge/View%20Profile-AadityaGupta-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe profile" />
+</a>
+
+**Top 1% globally** · **272 rooms** · **37 badges** · **Ruby league** · **111-day streak**
+
+</div>
+
+I actively sharpen offensive-security skills on [TryHackMe](https://tryhackme.com/p/AadityaGupta), having completed the **Jr Penetration Tester** path and **272 hands-on rooms** across:
+
+- **Web exploitation** — OWASP Top 10, Burp Suite and web fundamentals
+- **Network security** — Nmap, Wireshark and traffic analysis
+- **Offensive tooling** — Metasploit, Hydra, Gobuster, Nikto and hash cracking
+- **Practical labs** — Mr. Robot, Pentesting Principles and Intro to Web Hacking
+
+Ranked **#17,481 globally (Top 1%)**, Level 13, with **28,673 points** and a **111-day** hacking streak.
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -100,7 +125,7 @@ email:     adityaggupta0976@gmail.com
 
 ## 🏅 Certifications
 
-- 🎯 **Jr Penetration Tester** — TryHackMe
+- 🎯 **[Jr Penetration Tester](https://tryhackme.com/p/AadityaGupta)** — TryHackMe
 - 🌐 **Introduction to Cybersecurity** — Cisco Networking Academy
 - ☁️ **AWS Academy Graduate — Cloud Foundations** — Amazon Web Services
 - 🔐 **Cryptography and Network Security** — NPTEL
