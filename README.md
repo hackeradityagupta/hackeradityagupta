@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Aditya%20Gupta&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Cyber%20Security%20%7C%20Ethical%20Hacking%20%7C%20Red%20Teaming&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="Aditya Gupta banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Aditya%20Gupta&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Cyber%20Security%20%7C%20Ethical%20Hacking&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="Aditya Gupta banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(Cyber+Security)+Student;Vulnerability+Assessment+%26+Penetration+Testing;Python+%7C+Linux+%7C+Network+Security;Always+learning%2C+always+securing+%F0%9F%94%90" alt="Typing SVG" />
@@ -28,7 +28,7 @@
 name:      Aditya Gupta
 role:      B.Tech CSE (Cyber Security) Student
 location:  Surat, Gujarat, India
-focus:     Ethical Hacking · Red Teaming · Network Security
+focus:     Ethical Hacking · Network Security
 email:     adityaofficial772@gmail.com
 ```
 
