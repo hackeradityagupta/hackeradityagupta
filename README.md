@@ -96,7 +96,6 @@ email:     adityaofficial772@gmail.com
 
 <br/>
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hackeradityagupta&theme=github_dark" alt="Most commit language" />
 <img height="165" src="https://streak-stats.demolab.com?user=hackeradityagupta&theme=github-dark&hide_border=true" alt="GitHub streak" />
 
 </div>
