@@ -87,16 +87,17 @@ email:     adityaofficial772@gmail.com
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hackeradityagupta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackeradityagupta&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hackeradityagupta&theme=github_dark" alt="Profile summary" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=hackeradityagupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hackeradityagupta&theme=github_dark" alt="GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hackeradityagupta&theme=github_dark" alt="Repos per language" />
 
-<br/><br/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hackeradityagupta&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hackeradityagupta&theme=github_dark" alt="Most commit language" />
+<img height="165" src="https://streak-stats.demolab.com?user=hackeradityagupta&theme=github-dark&hide_border=true" alt="GitHub streak" />
 
 </div>
 
