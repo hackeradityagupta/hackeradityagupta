@@ -107,7 +107,7 @@ email:     adityaggupta0976@gmail.com
 
 ### 📜 Additional Forage Simulations (LinkedIn)
 
-- 📜 **Deloitte Australia Cybersecurity Job Simulation** · Forage · [Simulation](https://lnkd.in/grwZQyP5) · Completed a job simulation involving reading web activity logs, supporting a client in a cyber security breach, and identifying suspicious user activity
+- 📜 **Deloitte Australia Cybersecurity Job Simulation** · Forage · [Simulation](https://lnkd.in/grwZQyP5) · Issued Mar 2025 · Completed a job simulation involving reading web activity logs, supporting a client in a cyber security breach, and identifying suspicious user activity
 - 📜 **Penetration Testing Fundamentals – Certificate** · Cyber Defense Unit · [Simulation](https://lnkd.in/gG6fy9rk) · Completed a cybersecurity threat analysis simulation, utilized Python skills for ethical hacking, and avoided ransom payments by bruteforcing decryption keys
 
 </div>
