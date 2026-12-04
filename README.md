@@ -88,6 +88,7 @@ email:     adityaggupta0976@gmail.com
 - 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · Jun–Sep 2025
 
 ### 🎖 Workshops, Community & Badges
+- 📜 **Microsoft Mastercard Cybersecurity Job Simulation** · Forage · 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg)
 
 | Certificate | Event / Programme | Date | Certificate |
 | :--- | :--- | :---: | :---: |
