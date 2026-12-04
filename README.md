@@ -85,8 +85,7 @@ email:     adityaggupta0976@gmail.com
 
 ### 💼 Industry & Internship
 
-- 🏢 **[Industrial Participation Certificate — Cyber Security](certificates/SkillHigh-Industrial-Participation-Certificate.pdf)** · SkillHigh — Wipro Credential Platform Partner · Jun–Sep 2025
-- 📜 **[Internship Completion Certificate — Cyber Security](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · SkillHigh · Jun 2025
+- 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · Jun–Sep 2025
 
 ### 🎖 Workshops, Community & Badges
 
