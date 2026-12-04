@@ -87,6 +87,7 @@ email:     adityaggupta0976@gmail.com
 
 - 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · Jun–Sep 2025
 
+- 📜 **Microsoft Mastercard Cybersecurity Job Simulation** · Forage · 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg)
 
 ### 🎖 Workshops, Community & Badges
 
@@ -94,7 +95,7 @@ email:     adityaggupta0976@gmail.com
 | :--- | :--- | :---: | :---: |
 | 🤖 **AI Skills Fest 2026 — Badge** | Microsoft | 2026 | [View](certificates/Microsoft-AI-Skills-Fest-2026.jpeg) |
 | 📜 **Microsoft Mastercard Cybersecurity Job Simulation** | Forage | 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg) |
-| ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
+| 📜 **Penetration Testing Fundamentals – Certificate** | Cyber Defense Unit · CISA · Threat Analysis · Python · Ethical Hacking | [Simulation](https://lnkd.in/gG6fy9rk) | | | ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
 | 🏅 **Certificate of Appreciation** | null Vadodara July Meetup 2026 · null — The Open Security Community | Jul&nbsp;2026 | [View](certificates/null-Vadodara-Meetup-2026.png) |
 | 🛰️ **UAS / Drone Technology Bootcamp** *(40 hrs)* | MeitY · C-DAC · SwaYaan | Sep&nbsp;2025 | [View](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png) |
 
@@ -103,6 +104,11 @@ email:     adityaggupta0976@gmail.com
 <a href="certificates/">
   <img src="https://img.shields.io/badge/📁%20Browse%20All%20Certificates-0e75b6?style=for-the-badge" alt="All certificates" />
 </a>
+
+### 📜 Additional Forage Simulations (LinkedIn)
+
+- 📜 **Deloitte Australia Cybersecurity Job Simulation** · Forage · [Simulation](https://lnkd.in/grwZQyP5) · Completed a job simulation involving reading web activity logs, supporting a client in a cyber security breach, and identifying suspicious user activity
+- 📜 **Penetration Testing Fundamentals – Certificate** · Cyber Defense Unit · [Simulation](https://lnkd.in/gG6fy9rk) · Completed a cybersecurity threat analysis simulation, utilized Python skills for ethical hacking, and avoided ransom payments by bruteforcing decryption keys
 
 </div>
 
