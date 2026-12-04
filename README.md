@@ -136,9 +136,11 @@ email:     adityaggupta0976@gmail.com
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 Practice Scripts
 
-| Project | Description | Stack |
+Small Python utilities I built while learning — learning exercises, not production tools.
+
+| Script | What It Does | Stack |
 | :--- | :--- | :--- |
 | [**Intrusion Detection System**](https://github.com/hackeradityagupta/Intrusion-Detection-System-IDS-) | Network traffic monitor that detects suspicious activity and raises alerts. | `Python` `Scapy` `Networking` |
 | [**Secure File Encryption & Decryption**](https://github.com/hackeradityagupta/Secure-File-Encryption-Decryption) | Encrypts and decrypts files using symmetric cryptography to protect data at rest. | `Python` `Cryptography` |
@@ -200,7 +202,7 @@ I work engagements end-to-end — scoped, documented and reported — rather tha
 - **Virtualised range** — Kali Linux and Windows 10/Server VMs on VirtualBox, isolated on a host-only network
 - **Practice targets** — TryHackMe rooms plus deliberately vulnerable apps (DVWA, Metasploitable)
 - **Traffic & log analysis** — mirrored packet captures in Wireshark; Windows/Linux logs ingested into a local Splunk instance
-- **Custom tooling** — IDS, packet-filtering firewall, file-encryption utility and password auditor, all built from scratch ([see Featured Projects](#-featured-projects))
+- **Custom tooling** — IDS, packet-filtering firewall, file-encryption utility and password auditor, all built from scratch ([see practice scripts](#-practice-scripts))
 
 **📐 Working Principles**
 
