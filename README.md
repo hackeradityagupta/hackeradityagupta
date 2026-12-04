@@ -43,6 +43,11 @@ email:     adityaggupta0976@gmail.com
 
 ---
 
+
+### 💼 Industry & Internship
+
+- 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · Jun–Sep 2025
+
 ## ⚡ At a Glance
 
 | 🎯 TryHackMe | 🏅 Certifications | 🧪 Security Projects | 🎓 Education |
@@ -88,54 +93,6 @@ email:     adityaggupta0976@gmail.com
   <img src="https://img.shields.io/badge/📁%20Browse%20All%20Certificates-0e75b6?style=for-the-badge" alt="All certificates" />
 </a>
 
-### 📜 Additional Forage Simulations (LinkedIn)
-
-- 📜 **Deloitte Australia Cybersecurity Job Simulation** · Forage · [Simulation](https://lnkd.in/grwZQyP5) · Issued Mar 2025 · Completed a job simulation involving reading web activity logs, supporting a client in a cyber security breach, and identifying suspicious user activity
-- 📜 **Penetration Testing Fundamentals – Certificate** · Cyber Defense Unit · [Simulation](https://lnkd.in/gG6fy9rk) · Completed a cybersecurity threat analysis simulation, utilized Python skills for ethical hacking, and avoided ransom payments by bruteforcing decryption keys
-
-</div>
-
-**Highlights**
-
-- 🎯 **TryHackMe Top 1%** — Rank #15,234 · Level 13 · 111-day best streak
-- 🏅 **4 CPE credits** — null Vadodara July Meetup 2026
-
----
-
-## 🛠️ Tech Stack & Security Tooling
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Operating Systems**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-**Offensive Security**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-
-**Blue Team & SOC**
-
-![SIEM & Log Analysis](https://img.shields.io/badge/SIEM%20%26%20Log%20Analysis-1F3A5F?style=for-the-badge) ![Incident Response](https://img.shields.io/badge/Incident%20Response-B03A2E?style=for-the-badge) ![Threat Intelligence](https://img.shields.io/badge/Threat%20Intelligence-5B2C6F?style=for-the-badge) ![Phishing Analysis](https://img.shields.io/badge/Phishing%20Analysis-1E8449?style=for-the-badge)
-
-**Platforms & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-
----
-
-## 🛠️ Mini Projects
-
-Small Python utilities I built while learning — learning exercises, not production tools.
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| [**Intrusion Detection System**](https://github.com/hackeradityagupta/Intrusion-Detection-System-IDS-) | Network traffic monitor that detects suspicious activity and raises alerts. | `Python` `Scapy` `Networking` |
-| [**Secure File Encryption & Decryption**](https://github.com/hackeradityagupta/Secure-File-Encryption-Decryption) | Encrypts and decrypts files using symmetric cryptography to protect data at rest. | `Python` `Cryptography` |
-| [**Firewall**](https://github.com/hackeradityagupta/firewall) | Rule-based packet filtering to allow/deny traffic by IP, port and protocol. | `Python` `Network Security` |
-| [**Password Strength Checker**](https://github.com/hackeradityagupta/Password_Strength_Checker) | Audits password strength against length, complexity and common-pattern rules. | `Python` `Security Auditing` |
 
 <div align="center">
 
