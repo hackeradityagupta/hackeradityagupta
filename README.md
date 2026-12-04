@@ -95,7 +95,7 @@ email:     adityaggupta0976@gmail.com
 | :--- | :--- | :---: | :---: |
 | 🤖 **AI Skills Fest 2026 — Badge** | Microsoft | 2026 | [View](certificates/Microsoft-AI-Skills-Fest-2026.jpeg) |
 | 📜 **Microsoft Mastercard Cybersecurity Job Simulation** | Forage | 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg) |
-| 📜 **Penetration Testing Fundamentals – Certificate** | Cyber Defense Unit · CISA · Threat Analysis · Python · Ethical Hacking | [Simulation](https://lnkd.in/gG6fy9rk) | | | ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
+| 📜 **Penetration Testing Fundamentals – Certificate** | Cyber Defense Unit · CISA · Threat Analysis · Python · Ethical Hacking | 2026 | [View](https://lnkd.in/gG6fy9rk) |
 | 🏅 **Certificate of Appreciation** | null Vadodara July Meetup 2026 · null — The Open Security Community | Jul&nbsp;2026 | [View](certificates/null-Vadodara-Meetup-2026.png) |
 | 🛰️ **UAS / Drone Technology Bootcamp** *(40 hrs)* | MeitY · C-DAC · SwaYaan | Sep&nbsp;2025 | [View](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png) |
 
