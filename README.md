@@ -33,7 +33,7 @@ focus:     VAPT · SOC / Blue Team
 email:     adityaggupta0976@gmail.com
 ```
 
-- 🎓 Pursuing **B.Tech in Computer Science (Cyber Security)** at **Parul Institute of Technology, Vadodara** — GPA **7.10**
+- 🎓 Pursuing **B.Tech in Computer Science (Cyber Security)** at **Parul Institute of Technology, Vadodara** — GPA **7.01**
 - 🛡️ Hands-on with **vulnerability assessment, web app penetration testing, security auditing, incident response** and **log analysis**
 - 💼 **Cyber Security Industrial Intern** @ SkillRized *(Wipro Credential Platform Partner)* — Jun 2025 – Sep 2025
 - 🧪 Building security tools: **Intrusion Detection System, Firewall, File Encryption, Password Strength Checker**
