@@ -17,7 +17,7 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=hackeradityagupta&label=Profile%20views&color=0e75b6&style=flat) ![Followers](https://img.shields.io/github/followers/hackeradityagupta?label=Followers&style=flat&color=0e75b6) ![TryHackMe Top 1%](https://img.shields.io/badge/TryHackMe-Top%201%25-212C42?style=flat&logo=tryhackme&logoColor=white) ![SOC Level 1](https://img.shields.io/badge/SOC%20Level%201-Certified-2ea44f?style=flat) ![Jr Penetration Tester](https://img.shields.io/badge/Jr%20Penetration%20Tester-Certified-2ea44f?style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=hackeradityagupta&label=Profile%20views&color=0e75b6&style=flat) ![Followers](https://img.shields.io/github/followers/hackeradityagupta?label=Followers&style=flat&color=0e75b6) ![TryHackMe Top 1%](https://img.shields.io/badge/TryHackMe-Top%201%25-212C42?style=flat&logo=tryhackme&logoColor=white) ![SOC Level 1](https://img.shields.io/badge/SOC%20Level%201-Certified-2ea44f?style=flat) ![Jr Penetration Tester](https://img.shields.io/badge/Jr%20Penetration%20Tester-Certified-2ea44f?style=flat) ![AWS Academy Graduate](https://img.shields.io/badge/AWS%20Academy%20Graduate-Cloud%20Foundations-FF9900?style=flat&logo=amazonaws&logoColor=white)
 
 </div>
 
@@ -94,6 +94,17 @@ email:     adityaggupta0976@gmail.com
 
 > Offensive path covering **reconnaissance, enumeration, web exploitation (OWASP Top 10), Burp Suite, Metasploit, privilege escalation** and professional **vulnerability reporting**.
 
+### ☁️ AWS Academy Graduate — Cloud Foundations *(Training Badge)*
+
+<a href="https://lnkd.in/p/d79pj_i41">
+  <img src="https://img.shields.io/badge/AWS%20Academy%20Graduate-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Academy Graduate — Cloud Foundations Training Badge" />
+</a>
+
+🔗 **[Verify badge](https://lnkd.in/p/d79pj_i41)** · Issued by **Amazon Web Services Training and Certification** · Sep 2026 · 📄 [Certificate PDF](certificates/AWS-Academy-Cloud-Foundations.pdf)
+
+> Earners of this badge have taken the AWS Academy Cloud Foundations course.
+> **Skills:** `AWS Architecture` `AWS Cloud` `AWS Core Services` `AWS Pricing` `AWS Support`
+
 ### 📋 All Certifications
 
 | # | Certificate | Issuer / Programme | Category | Date | Certificate |
@@ -103,7 +114,7 @@ email:     adityaggupta0976@gmail.com
 | 03 | 📜 **Penetration Testing Fundamentals** | Cyber Defense Unit · CISA | Offensive / VAPT | 2026 | [View](https://lnkd.in/gG6fy9rk) |
 | 04 | 🕵️ **Introduction to Penetration Testing** | Cisco Networking Academy | Offensive / Fundamentals | Dec&nbsp;2025 | [View](certificates/Introduction-to-Penetration-Testing.pdf) |
 | 05 | 🌐 **Introduction to Cybersecurity** | Cisco Networking Academy | Fundamentals | Sep&nbsp;2025 | [View](certificates/Introduction-to-Cybersecurity-Cisco.pdf) |
-| 06 | ☁️ **AWS Academy Cloud Foundations** | AWS Academy | Cloud Security | Sep&nbsp;2026 | [View](certificates/AWS-Academy-Cloud-Foundations.pdf) |
+| 06 | ☁️ **AWS Academy Graduate — Cloud Foundations** *(Training Badge)* | Amazon Web Services Training & Certification | Cloud | Sep&nbsp;2026 | [Verify](https://lnkd.in/p/d79pj_i41) · [PDF](certificates/AWS-Academy-Cloud-Foundations.pdf) |
 | 07 | 🔐 **Cryptography & Network Security** *(12-week)* | NPTEL · IIT | Cryptography | Apr&nbsp;2026 | [View](certificates/NPTEL-Cryptography-and-Network-Security.pdf) |
 | 08 | ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Offensive / Workshop | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
 | 09 | 📊 **Microsoft Mastercard Cybersecurity Job Simulation** | Forage · Microsoft & Mastercard | Industry Simulation | 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg) |
