@@ -254,11 +254,9 @@ Hands-on security tooling I designed and built from scratch — each one solves 
 
 </div>
 
-| 💎 League | ⚡ Capability | ❓ Questions Answered | 🛣️ Paths Completed | 🔥 Current Streak |
-| :---: | :---: | :---: | :---: | :---: |
-| **Ruby** | **66.72 / 100** | **210** | **3** | **10 days** |
-
-**🛣️ Completed paths** — `Jr Penetration Tester` · `Jr Penetration Tester (Legacy)` · `SOC Level 1`
+| 💎 League | ⚡ Capability Score |
+| :---: | :---: |
+| **Ruby** | **66.72 / 100** |
 
 **🎖️ Recent badges (39 total)** — `SOC Level 1` · `Jr Penetration Tester` · `Burp'ed` · `Pentesting Principles` · `Intro to Web Hacking` · `7 Day Streak` — and 33 more on my [TryHackMe profile](https://tryhackme.com/p/AadityaGupta).
 
