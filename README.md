@@ -59,7 +59,7 @@ email:     adityaggupta0976@gmail.com
 
 | 🎯 TryHackMe | 🏅 Certifications | 🧪 Security Projects | 🎓 Education |
 | :---: | :---: | :---: | :---: |
-| **Top 1%** globally<br/>279 rooms · 30,519 pts | **13** certifications & badges | **4** hands-on tools built | **B.Tech CSE**<br/>Cyber Security |
+| **Top 1%** globally<br/>288 rooms · 31,865 pts · 39 badges | **13** certifications & badges | **4** hands-on tools built | **B.Tech CSE**<br/>Cyber Security |
 
 ---
 
@@ -248,11 +248,21 @@ Hands-on security tooling I designed and built from scratch — each one solves 
 
 | 🏆 Rank | 🚪 Rooms | 🎖 Badges | ⭐ Points | 🔥 Best Streak |
 | :---: | :---: | :---: | :---: | :---: |
-| **#15,234** · Top 1% · Lvl 13 | **279** | **39** | **30,519** | **111 days** |
+| **#13,873** · Top 1% · Lvl 13 | **288** | **39** | **31,865** | **111 days** |
 
 <!-- THM:END -->
 
 </div>
+
+| 💎 League | ⚡ Capability | ❓ Questions Answered | 🛣️ Paths Completed | 🔥 Current Streak |
+| :---: | :---: | :---: | :---: | :---: |
+| **Ruby** | **66.72 / 100** | **210** | **3** | **10 days** |
+
+**🛣️ Completed paths** — `Jr Penetration Tester` · `Jr Penetration Tester (Legacy)` · `SOC Level 1`
+
+**🎖️ Recent badges (39 total)** — `SOC Level 1` · `Jr Penetration Tester` · `Burp'ed` · `Pentesting Principles` · `Intro to Web Hacking` · `7 Day Streak` — and 33 more on my [TryHackMe profile](https://tryhackme.com/p/AadityaGupta).
+
+**🧰 Top tools in use** — `Web` `Linux` `Nmap` `Burp Suite` `curl` `Wireshark` `Hydra` `Gobuster` `Windows` `Nikto`
 
 I actively sharpen offensive and defensive security skills on [TryHackMe](https://tryhackme.com/p/AadityaGupta), having completed the **SOC Level 1** and **Jr Penetration Tester** paths and **hundreds of hands-on rooms** across:
 

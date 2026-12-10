@@ -21,7 +21,13 @@ API = f"https://tryhackme.com/api/v2/public-profile?username={USERNAME}"
 def fetch_profile() -> dict:
     request = urllib.request.Request(API, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(request, timeout=20) as response:
-        return json.load(response)["data"]
+        payload = json.load(response)
+    data = payload.get("data")
+    if not data:
+        # TryHackMe sometimes answers 200 with a bot-challenge body instead of data.
+        error = payload.get("error") or {}
+        raise urllib.error.URLError(error.get("message") or "no profile data returned")
+    return data
 
 
 def build_table(data: dict) -> str:
