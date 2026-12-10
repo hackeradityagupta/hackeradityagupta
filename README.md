@@ -17,7 +17,7 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=hackeradityagupta&label=Profile%20views&color=0e75b6&style=flat) ![Followers](https://img.shields.io/github/followers/hackeradityagupta?label=Followers&style=flat&color=0e75b6) ![TryHackMe Top 1%](https://img.shields.io/badge/TryHackMe-Top%201%25-212C42?style=flat&logo=tryhackme&logoColor=white) ![SOC Level 1](https://img.shields.io/badge/SOC%20Level%201-Certified-2ea44f?style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=hackeradityagupta&label=Profile%20views&color=0e75b6&style=flat) ![Followers](https://img.shields.io/github/followers/hackeradityagupta?label=Followers&style=flat&color=0e75b6) ![TryHackMe Top 1%](https://img.shields.io/badge/TryHackMe-Top%201%25-212C42?style=flat&logo=tryhackme&logoColor=white) ![SOC Level 1](https://img.shields.io/badge/SOC%20Level%201-Certified-2ea44f?style=flat) ![Jr Penetration Tester](https://img.shields.io/badge/Jr%20Penetration%20Tester-Certified-2ea44f?style=flat)
 
 </div>
 
@@ -35,7 +35,7 @@ email:     adityaggupta0976@gmail.com
 
 - 🎓 Pursuing **B.Tech in Computer Science (Cyber Security)** at **Parul Institute of Technology, Vadodara** — GPA **7.01**
 - 🛡️ Hands-on with **vulnerability assessment, web app penetration testing, security auditing, incident response** and **log analysis**
-- 💼 **Cyber Security Industrial Intern** @ SkillRized *(Wipro Credential Platform Partner)* — Jun 2025 – Sep 2025
+- 💼 **Cyber Security Industrial Intern** @ SkillHigh *(Wipro Credential Platform Partner)* — Jun 2025
 - 🧪 Building security tools: **Intrusion Detection System, Firewall, File Encryption, Password Strength Checker**
 - 🌱 Currently sharpening **SOC operations, threat detection and malware analysis**
 - 🎯 **TryHackMe Top 1%** — completed the **SOC Level 1** & **Jr Penetration Tester** paths
@@ -43,16 +43,23 @@ email:     adityaggupta0976@gmail.com
 
 ---
 
+## 💼 Industry & Internship
 
-### 💼 Industry & Internship
+- 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · 3 – 6 Jun 2025 · Cert ID `CS22816I`
+- 📜 **Microsoft Mastercard Cybersecurity Job Simulation** · Forage · 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg)
 
-- 🏢 **[Cyber Security Industrial Internship — SkillHigh](certificates/SkillHigh-Internship-Completion-Certificate.pdf)** · Wipro Credential Platform Partner · Jun–Sep 2025
+## 📜 Additional Forage Simulations (LinkedIn)
+
+- 📜 **Deloitte Australia Cybersecurity Job Simulation** · Forage · [Simulation](https://lnkd.in/grwZQyP5) · Issued Mar 2025 · Read web activity logs, supported a client in a cyber security breach, and identified suspicious user activity
+- 📜 **Penetration Testing Fundamentals – Certificate** · Cyber Defense Unit · [Simulation](https://lnkd.in/gG6fy9rk) · 2026 · Cybersecurity threat analysis simulation using Python for ethical hacking; recovered data by bruteforcing decryption keys instead of paying a ransom
+
+---
 
 ## ⚡ At a Glance
 
 | 🎯 TryHackMe | 🏅 Certifications | 🧪 Security Projects | 🎓 Education |
 | :---: | :---: | :---: | :---: |
-| **Top 1%** globally<br/>279 rooms · 30,519 pts | **6** certifications | **4** hands-on tools built | **B.Tech CSE**<br/>Cyber Security |
+| **Top 1%** globally<br/>279 rooms · 30,519 pts | **13** certifications & badges | **4** hands-on tools built | **B.Tech CSE**<br/>Cyber Security |
 
 ---
 
@@ -77,15 +84,33 @@ email:     adityaggupta0976@gmail.com
 
 > **65+ hours** of hands-on blue-team training — **SIEM alert triage**, **phishing analysis**, **Windows & Linux log analysis**, **incident response** and **threat detection**. This is the defensive counterpart to my Jr Penetration Tester path.
 
-<br/>
+### ⚔️ Jr Penetration Tester · TryHackMe
 
-| Certificate | Event / Programme | Date | Certificate |
-| :--- | :--- | :---: | :---: |
-| 🤖 **AI Skills Fest 2026 — Badge** | Microsoft | 2026 | [View](certificates/Microsoft-AI-Skills-Fest-2026.jpeg) |
-| 📜 **Penetration Testing Fundamentals – Certificate** | Cyber Defense Unit · CISA · Threat Analysis · Python · Ethical Hacking | 2026 | [View](https://lnkd.in/gG6fy9rk) |
-| ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
-| 🏅 **Certificate of Appreciation** | null Vadodara July Meetup 2026 · null — The Open Security Community | Jul&nbsp;2026 | [View](certificates/null-Vadodara-Meetup-2026.png) |
-| 🛰️ **UAS / Drone Technology Bootcamp** *(40 hrs)* | MeitY · C-DAC · SwaYaan | Sep&nbsp;2025 | [View](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png) |
+<a href="https://tryhackme.com/p/AadityaGupta">
+  <img src="https://img.shields.io/badge/Jr%20Penetration%20Tester-TryHackMe%20%C2%B7%20Certified-0b6e99?style=for-the-badge&logo=tryhackme&logoColor=white" alt="Jr Penetration Tester — TryHackMe" />
+</a>
+
+📄 **[View certificate](certificates/Jr-Penetration-Tester-TryHackMe.pdf)**
+
+> Offensive path covering **reconnaissance, enumeration, web exploitation (OWASP Top 10), Burp Suite, Metasploit, privilege escalation** and professional **vulnerability reporting**.
+
+### 📋 All Certifications
+
+| # | Certificate | Issuer / Programme | Category | Date | Certificate |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| 01 | 🛡️ **SOC Level 1** | TryHackMe | Blue Team / SOC | Dec&nbsp;2026 | [View](certificates/SOC-Level-1-TryHackMe.pdf) |
+| 02 | ⚔️ **Jr Penetration Tester** | TryHackMe | Offensive / VAPT | 2026 | [View](certificates/Jr-Penetration-Tester-TryHackMe.pdf) |
+| 03 | 📜 **Penetration Testing Fundamentals** | Cyber Defense Unit · CISA | Offensive / VAPT | 2026 | [View](https://lnkd.in/gG6fy9rk) |
+| 04 | 🕵️ **Introduction to Penetration Testing** | Cisco Networking Academy | Offensive / Fundamentals | Dec&nbsp;2025 | [View](certificates/Introduction-to-Penetration-Testing.pdf) |
+| 05 | 🌐 **Introduction to Cybersecurity** | Cisco Networking Academy | Fundamentals | Sep&nbsp;2025 | [View](certificates/Introduction-to-Cybersecurity-Cisco.pdf) |
+| 06 | ☁️ **AWS Academy Cloud Foundations** | AWS Academy | Cloud Security | Sep&nbsp;2026 | [View](certificates/AWS-Academy-Cloud-Foundations.pdf) |
+| 07 | 🔐 **Cryptography & Network Security** *(12-week)* | NPTEL · IIT | Cryptography | Apr&nbsp;2026 | [View](certificates/NPTEL-Cryptography-and-Network-Security.pdf) |
+| 08 | ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Offensive / Workshop | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
+| 09 | 📊 **Microsoft Mastercard Cybersecurity Job Simulation** | Forage · Microsoft & Mastercard | Industry Simulation | 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg) |
+| 10 | 📜 **Deloitte Australia Cybersecurity Job Simulation** | Forage · Deloitte | Industry Simulation | Mar&nbsp;2025 | [View](https://lnkd.in/grwZQyP5) |
+| 11 | 🏅 **Certificate of Appreciation** | null Vadodara July Meetup 2026 · null — The Open Security Community | Community | Jul&nbsp;2026 | [View](certificates/null-Vadodara-Meetup-2026.png) |
+| 12 | 🛰️ **UAS / Drone Technology Bootcamp** *(40 hrs)* | MeitY · C-DAC · SwaYaan | Emerging Tech | Sep&nbsp;2025 | [View](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png) |
+| 13 | 🤖 **AI Skills Fest 2026 — Badge** | Microsoft | AI / Badge | 2026 | [View](certificates/Microsoft-AI-Skills-Fest-2026.jpeg) |
 
 <div align="center">
 
@@ -93,6 +118,20 @@ email:     adityaggupta0976@gmail.com
   <img src="https://img.shields.io/badge/📁%20Browse%20All%20Certificates-0e75b6?style=for-the-badge" alt="All certificates" />
 </a>
 
+</div>
+
+---
+
+## 🧪 Projects
+
+Hands-on security tooling I designed and built from scratch — each one solves a real defensive problem, not a tutorial copy.
+
+| # | Project | What It Does | Stack | Repo |
+| :---: | :--- | :--- | :--- | :---: |
+| 01 | 🛡️ **Intrusion Detection System (IDS)** | GUI network IDS that sniffs live traffic and raises alerts on **port scans** and **DDoS attempts** in real time | `Python` `Scapy` `Tkinter` | [Repo](https://github.com/hackeradityagupta/Intrusion-Detection-System-IDS-) |
+| 02 | 🔥 **Firewall** | Packet-filtering firewall that blocks traffic by **IP address and port**, with thread-safe rule management and logging | `Python` `Scapy` `Threading` | [Repo](https://github.com/hackeradityagupta/firewall) |
+| 03 | 🔐 **Secure File Encryption / Decryption** | **AES-CBC** file encryption tool with random IV generation per file and a desktop GUI for encrypt/decrypt workflows | `Python` `PyCryptodome` `Tkinter` | [Repo](https://github.com/hackeradityagupta/Secure-File-Encryption-Decryption) |
+| 04 | 🔑 **Password Strength Checker** | Password auditor that scores strength using **entropy calculation** and character-set analysis, with actionable feedback | `Python` `Tkinter` | [Repo](https://github.com/hackeradityagupta/Password_Strength_Checker) |
 
 <div align="center">
 
@@ -132,7 +171,7 @@ I actively sharpen offensive and defensive security skills on [TryHackMe](https:
 
 ---
 
-## 🧪 Methodology & Lab Environment
+## 🧭 Methodology & Lab Environment
 
 I work engagements end-to-end — scoped, documented and reported — rather than stopping at the exploit.
 
@@ -149,7 +188,7 @@ I work engagements end-to-end — scoped, documented and reported — rather tha
 - **Virtualised range** — Kali Linux and Windows 10/Server VMs on VirtualBox, isolated on a host-only network
 - **Practice targets** — TryHackMe rooms plus deliberately vulnerable apps (DVWA, Metasploitable)
 - **Traffic & log analysis** — mirrored packet captures in Wireshark; Windows/Linux logs ingested into a local Splunk instance
-- **Custom tooling** — IDS, packet-filtering firewall, file-encryption utility and password auditor, all built from scratch (see **Mini Projects** below)
+- **Custom tooling** — IDS, packet-filtering firewall, file-encryption utility and password auditor, all built from scratch (see **Projects** above)
 
 **📐 Working Principles**
 
