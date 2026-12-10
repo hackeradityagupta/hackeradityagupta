@@ -105,23 +105,105 @@ email:     adityaggupta0976@gmail.com
 > Earners of this badge have taken the AWS Academy Cloud Foundations course.
 > **Skills:** `AWS Architecture` `AWS Cloud` `AWS Core Services` `AWS Pricing` `AWS Support`
 
-### 📋 All Certifications
+### 📜 Penetration Testing Fundamentals · Cyber Defense Unit
 
-| # | Certificate | Issuer / Programme | Category | Date | Certificate |
-| :---: | :--- | :--- | :--- | :---: | :---: |
-| 01 | 🛡️ **SOC Level 1** | TryHackMe | Blue Team / SOC | Dec&nbsp;2026 | [View](certificates/SOC-Level-1-TryHackMe.pdf) |
-| 02 | ⚔️ **Jr Penetration Tester** | TryHackMe | Offensive / VAPT | 2026 | [View](certificates/Jr-Penetration-Tester-TryHackMe.pdf) |
-| 03 | 📜 **Penetration Testing Fundamentals** | Cyber Defense Unit · CISA | Offensive / VAPT | 2026 | [View](https://lnkd.in/gG6fy9rk) |
-| 04 | 🕵️ **Introduction to Penetration Testing** | Cisco Networking Academy | Offensive / Fundamentals | Dec&nbsp;2025 | [View](certificates/Introduction-to-Penetration-Testing.pdf) |
-| 05 | 🌐 **Introduction to Cybersecurity** | Cisco Networking Academy | Fundamentals | Sep&nbsp;2025 | [View](certificates/Introduction-to-Cybersecurity-Cisco.pdf) |
-| 06 | ☁️ **AWS Academy Graduate — Cloud Foundations** *(Training Badge)* | Amazon Web Services Training & Certification | Cloud | Sep&nbsp;2026 | [Verify](https://lnkd.in/p/d79pj_i41) · [PDF](certificates/AWS-Academy-Cloud-Foundations.pdf) |
-| 07 | 🔐 **Cryptography & Network Security** *(12-week)* | NPTEL · IIT | Cryptography | Apr&nbsp;2026 | [View](certificates/NPTEL-Cryptography-and-Network-Security.pdf) |
-| 08 | ⚔️ **Ethical Hacking Workshop** | Hackverse 2.0 · Techfest, IIT Bombay × Craw Cyber Security | Offensive / Workshop | Dec&nbsp;2025 | [View](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png) |
-| 09 | 📊 **Microsoft Mastercard Cybersecurity Job Simulation** | Forage · Microsoft & Mastercard | Industry Simulation | 2026 | [View](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg) |
-| 10 | 📜 **Deloitte Australia Cybersecurity Job Simulation** | Forage · Deloitte | Industry Simulation | Mar&nbsp;2025 | [View](https://lnkd.in/grwZQyP5) |
-| 11 | 🏅 **Certificate of Appreciation** | null Vadodara July Meetup 2026 · null — The Open Security Community | Community | Jul&nbsp;2026 | [View](certificates/null-Vadodara-Meetup-2026.png) |
-| 12 | 🛰️ **UAS / Drone Technology Bootcamp** *(40 hrs)* | MeitY · C-DAC · SwaYaan | Emerging Tech | Sep&nbsp;2025 | [View](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png) |
-| 13 | 🤖 **AI Skills Fest 2026 — Badge** | Microsoft | AI / Badge | 2026 | [View](certificates/Microsoft-AI-Skills-Fest-2026.jpeg) |
+<a href="https://lnkd.in/gG6fy9rk">
+  <img src="https://img.shields.io/badge/Penetration%20Testing%20Fundamentals-Cyber%20Defense%20Unit%20%C2%B7%202026-6e40c9?style=for-the-badge" alt="Penetration Testing Fundamentals — Cyber Defense Unit" />
+</a>
+
+🔗 **[View simulation credential](https://lnkd.in/gG6fy9rk)** · Cybersecurity threat analysis · 2026
+
+> **Ethical hacking with Python** — threat analysis simulation where I avoided a ransom payment by **bruteforcing decryption keys** instead of paying. Covers **CISA-aligned threat analysis**, scripting and offensive fundamentals.
+
+### 🕵️ Introduction to Penetration Testing · Cisco Networking Academy
+
+<a href="certificates/Introduction-to-Penetration-Testing.pdf">
+  <img src="https://img.shields.io/badge/Introduction%20to%20Penetration%20Testing-Cisco%20Networking%20Academy%20%C2%B7%20Dec%202025-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Introduction to Penetration Testing — Cisco Networking Academy" />
+</a>
+
+📄 **[View certificate](certificates/Introduction-to-Penetration-Testing.pdf)** · issued 25 Dec 2025
+
+> Foundational ethical hacking course covering the **core goals of penetration testing**, the various **types and scopes of assessments**, and how professional pentests are planned and delivered.
+
+### 🌐 Introduction to Cybersecurity · Cisco Networking Academy
+
+<a href="certificates/Introduction-to-Cybersecurity-Cisco.pdf">
+  <img src="https://img.shields.io/badge/Introduction%20to%20Cybersecurity-Cisco%20Networking%20Academy%20%C2%B7%20Sep%202025-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Introduction to Cybersecurity — Cisco Networking Academy" />
+</a>
+
+📄 **[View certificate](certificates/Introduction-to-Cybersecurity-Cisco.pdf)** · issued 4 Sep 2025
+
+> Core security foundations — the **threat landscape**, common attack types, **network defense principles**, and the organisational and career dimensions of cybersecurity.
+
+### 🔐 Cryptography & Network Security · NPTEL
+
+<a href="certificates/NPTEL-Cryptography-and-Network-Security.pdf">
+  <img src="https://img.shields.io/badge/Cryptography%20%26%20Network%20Security-NPTEL%20%C2%B7%2012%20weeks%20%C2%B7%202026-7b2cbf?style=for-the-badge" alt="Cryptography and Network Security — NPTEL" />
+</a>
+
+📄 **[View certificate](certificates/NPTEL-Cryptography-and-Network-Security.pdf)** · Jan – Apr 2026 · 12-week course · scored **62%**
+
+> IIT-delivered certification on **symmetric and asymmetric ciphers, hashing, key exchange, authentication** and the network security protocols that underpin every secure connection.
+
+### ⚔️ Ethical Hacking Workshop · IIT Bombay Techfest
+
+<a href="certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png">
+  <img src="https://img.shields.io/badge/Ethical%20Hacking%20Workshop-Techfest%20IIT%20Bombay%20%C3%97%20Craw%20%C2%B7%20Dec%202025-ff6b35?style=for-the-badge" alt="Ethical Hacking Workshop — Techfest IIT Bombay" />
+</a>
+
+📄 **[View certificate](certificates/Ethical-Hacking-Workshop-Techfest-IIT-Bombay.png)** · Hackverse 2.0 · Dec 2025
+
+> Hands-on offensive security workshop at **Asia's largest science & technology festival** — reconnaissance, the exploitation workflow and the **attacker mindset**, delivered by Craw Cyber Security.
+
+### 📊 Microsoft Mastercard Cybersecurity Job Simulation · Forage
+
+<a href="certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg">
+  <img src="https://img.shields.io/badge/Microsoft%20Mastercard%20Cybersecurity-Forage%20%C2%B7%20Job%20Simulation%20%C2%B7%202026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Mastercard Cybersecurity Job Simulation — Forage" />
+</a>
+
+📄 **[View certificate](certificates/Microsoft-Mastercard-Cybersecurity-Certificate.jpg)** · Forage · 2026
+
+> Industry job simulation for a **financial-services security team** — phishing analysis, security awareness workflows and translating technical risk into **stakeholder-ready recommendations**.
+
+### 📜 Deloitte Australia Cybersecurity Job Simulation · Forage
+
+<a href="https://lnkd.in/grwZQyP5">
+  <img src="https://img.shields.io/badge/Deloitte%20Australia%20Cybersecurity-Forage%20%C2%B7%20Mar%202025-86BC25?style=for-the-badge" alt="Deloitte Australia Cybersecurity Job Simulation — Forage" />
+</a>
+
+🔗 **[View simulation credential](https://lnkd.in/grwZQyP5)** · issued Mar 2025
+
+> Read **web activity logs**, supported a client through a **cyber security breach**, and identified **suspicious user activity** — practical log-analysis and incident-support work.
+
+### 🏅 Certificate of Appreciation · null Vadodara
+
+<a href="certificates/null-Vadodara-Meetup-2026.png">
+  <img src="https://img.shields.io/badge/Certificate%20of%20Appreciation-null%20Vadodara%20Meetup%20%C2%B7%20Jul%202026-8b5cf6?style=for-the-badge" alt="Certificate of Appreciation — null Vadodara July Meetup 2026" />
+</a>
+
+📄 **[View certificate](certificates/null-Vadodara-Meetup-2026.png)** · Jul 2026
+
+> Recognised by **null — The Open Security Community**, India's largest open security community, at the **Vadodara July 2026 meetup** for engagement with the local security community.
+
+### 🛰️ UAS / Drone Technology Bootcamp · MeitY · C-DAC
+
+<a href="certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png">
+  <img src="https://img.shields.io/badge/UAS%20%2F%20Drone%20Technology%20Bootcamp-MeitY%20%C2%B7%20C-DAC%20%C2%B7%2040%20hrs%20%C2%B7%20Sep%202025-0ea5e9?style=for-the-badge" alt="UAS Drone Technology Bootcamp — MeitY C-DAC" />
+</a>
+
+📄 **[View certificate](certificates/UAS-Drone-Technology-Bootcamp-C-DAC.png)** · 40 hours · Sep 2025
+
+> Government-backed **40-hour bootcamp** (MeitY · C-DAC · SwaYaan) on unmanned aerial systems — drone architecture, flight systems and real-world applications, including their **security and privacy implications**.
+
+### 🤖 AI Skills Fest 2026 — Badge · Microsoft
+
+<a href="certificates/Microsoft-AI-Skills-Fest-2026.jpeg">
+  <img src="https://img.shields.io/badge/AI%20Skills%20Fest%202026-Badge%20%C2%B7%20Microsoft-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white" alt="AI Skills Fest 2026 Badge — Microsoft" />
+</a>
+
+📄 **[View badge](certificates/Microsoft-AI-Skills-Fest-2026.jpeg)** · Microsoft · 2026
+
+> Microsoft **AI Skills Fest 2026** participation badge — hands-on exposure to **generative AI and Copilot** workflows, useful for AI-assisted detection and security automation.
 
 <div align="center">
 
