@@ -23,15 +23,13 @@
 
 ---
 
-## 🌐 Live Portfolio
-
 <div align="center">
 
-<a href="https://hackeradityagupta.github.io/">
-  <img src="assets/portfolio-preview.jpeg" alt="Aditya Gupta — live portfolio" width="100%" />
-</a>
+<h1>
+  <a href="https://hackeradityagupta.github.io/">PORTFOLIO</a>
+</h1>
 
-**Scroll-driven intro · interactive terminal · projects · certifications · live TryHackMe stats**
+**hackeradityagupta.github.io** — scroll-driven intro · interactive terminal · projects · certifications · live TryHackMe stats
 
 [![Open Portfolio](https://img.shields.io/badge/Open%20Portfolio-hackeradityagupta.github.io-FF3B30?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hackeradityagupta.github.io/)
 
