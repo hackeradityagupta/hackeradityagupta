@@ -25,9 +25,7 @@
 
 <div align="center">
 
-<h1>
-  <a href="https://hackeradityagupta.github.io/">PORTFOLIO</a>
-</h1>
+<h1>PORTFOLIO</h1>
 
 **hackeradityagupta.github.io** — scroll-driven intro · interactive terminal · projects · certifications · live TryHackMe stats
 
