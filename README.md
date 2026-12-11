@@ -13,11 +13,27 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-b47b1431b/) [![Gmail](https://img.shields.io/badge/Email-adityaggupta0976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaggupta0976@gmail.com) [![X](https://img.shields.io/badge/X-@AdityaG51227057-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdityaG51227057) [![TryHackMe](https://img.shields.io/badge/TryHackMe-AadityaGupta-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AadityaGupta)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hackeradityagupta.github.io-FF3B30?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hackeradityagupta.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-b47b1431b/) [![Gmail](https://img.shields.io/badge/Email-adityaggupta0976%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adityaggupta0976@gmail.com) [![X](https://img.shields.io/badge/X-@AdityaG51227057-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdityaG51227057) [![TryHackMe](https://img.shields.io/badge/TryHackMe-AadityaGupta-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AadityaGupta)
 
 <br/>
 
 ![Profile views](https://komarev.com/ghpvc/?username=hackeradityagupta&label=Profile%20views&color=0e75b6&style=flat) ![Followers](https://img.shields.io/github/followers/hackeradityagupta?label=Followers&style=flat&color=0e75b6) ![TryHackMe Top 1%](https://img.shields.io/badge/TryHackMe-Top%201%25-212C42?style=flat&logo=tryhackme&logoColor=white) ![SOC Level 1](https://img.shields.io/badge/SOC%20Level%201-Certified-2ea44f?style=flat) ![Jr Penetration Tester](https://img.shields.io/badge/Jr%20Penetration%20Tester-Certified-2ea44f?style=flat) ![AWS Academy Graduate](https://img.shields.io/badge/AWS%20Academy%20Graduate-Cloud%20Foundations-FF9900?style=flat&logo=amazonaws&logoColor=white)
+
+</div>
+
+---
+
+## 🌐 Live Portfolio
+
+<div align="center">
+
+<a href="https://hackeradityagupta.github.io/">
+  <img src="assets/portfolio-preview.jpeg" alt="Aditya Gupta — live portfolio" width="100%" />
+</a>
+
+**Scroll-driven intro · interactive terminal · projects · certifications · live TryHackMe stats**
+
+[![Open Portfolio](https://img.shields.io/badge/Open%20Portfolio-hackeradityagupta.github.io-FF3B30?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hackeradityagupta.github.io/)
 
 </div>
 
